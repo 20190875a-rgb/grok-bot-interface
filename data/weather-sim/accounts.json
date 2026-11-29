@@ -101,7 +101,7 @@
     "bankroll": 600.0,
     "starting_bankroll": 1000,
     "bets_won": 0,
-    "bets_lost": 3,
+    "bets_lost": 4,
     "history": [
       {
         "target_date": "2026-10-28",
@@ -124,6 +124,14 @@
         "result": "lost",
         "bucket": "7°C",
         "resolved": "8°C",
+        "stake": 100,
+        "payout": 0
+      },
+      {
+        "target_date": "2026-11-28",
+        "result": "lost",
+        "bucket": "11°C",
+        "resolved": "12°C",
         "stake": 100,
         "payout": 0
       }
