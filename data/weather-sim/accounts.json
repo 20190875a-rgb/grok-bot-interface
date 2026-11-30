@@ -4,7 +4,7 @@
     "city": "london",
     "horizon": 1,
     "horizon_tag": "d1",
-    "bankroll": 945.6582,
+    "bankroll": 845.6582,
     "starting_bankroll": 1000,
     "bets_won": 5,
     "bets_lost": 5,
@@ -147,7 +147,7 @@
     "bankroll": 1025.8088,
     "starting_bankroll": 1000,
     "bets_won": 4,
-    "bets_lost": 3,
+    "bets_lost": 4,
     "history": [
       {
         "target_date": "2026-11-05",
@@ -204,6 +204,14 @@
         "resolved": "5°C",
         "stake": 100,
         "payout": 208.3333
+      },
+      {
+        "target_date": "2026-11-29",
+        "result": "lost",
+        "bucket": "11°C",
+        "resolved": "12°C",
+        "stake": 100,
+        "payout": 0
       }
     ],
     "reset_at": "2026-10-26 17:31 HKT",
@@ -451,7 +459,7 @@
     "bankroll": 1093.9024,
     "starting_bankroll": 1000,
     "bets_won": 2,
-    "bets_lost": 1,
+    "bets_lost": 2,
     "history": [
       {
         "target_date": "2026-11-09",
@@ -476,6 +484,15 @@
         "result": "lost",
         "bucket": "26°C",
         "resolved": "25°C",
+        "stake": 100,
+        "payout": 0,
+        "settlement_mode": "polymarket_price_after_local_day_plus_6h"
+      },
+      {
+        "target_date": "2026-11-29",
+        "result": "lost",
+        "bucket": "23°C",
+        "resolved": "22°C",
         "stake": 100,
         "payout": 0,
         "settlement_mode": "polymarket_price_after_local_day_plus_6h"
@@ -533,7 +550,7 @@
     "bankroll": 950.0,
     "starting_bankroll": 1000,
     "bets_won": 1,
-    "bets_lost": 1,
+    "bets_lost": 2,
     "history": [
       {
         "target_date": "2026-11-11",
@@ -549,6 +566,15 @@
         "result": "lost",
         "bucket": "27°C",
         "resolved": "26°C",
+        "stake": 100,
+        "payout": 0,
+        "settlement_mode": "polymarket_price_after_local_day_plus_6h"
+      },
+      {
+        "target_date": "2026-11-29",
+        "result": "lost",
+        "bucket": "23°C",
+        "resolved": "22°C",
         "stake": 100,
         "payout": 0,
         "settlement_mode": "polymarket_price_after_local_day_plus_6h"
