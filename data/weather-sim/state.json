@@ -1,87 +1,57 @@
 {
-  "last_run": "2026-11-30T00:54:51Z",
-  "last_run_hkt": "2026-11-30 08:54 HKT",
+  "last_run": "2026-12-01T00:51:51Z",
+  "last_run_hkt": "2026-12-01 08:51 HKT",
   "run_type": "daily_settle_predict_bet",
   "strategy": "v3.2",
-  "predictions_file": "predictions/2026-11-30.json",
+  "predictions_file": "predictions/2026-12-01.json",
   "open_bets": 1,
   "no_market_bets": 65,
   "total_staked_in_open": 100,
-  "settled_this_run": [
-    {
-      "account": "london_d3",
-      "result": "lost",
-      "bucket": "11°C",
-      "resolved": "12°C",
-      "payout": 0,
-      "target": "2026-11-29",
-      "mode": "polymarket_official"
-    },
-    {
-      "account": "hong_kong_d3",
-      "result": "lost",
-      "bucket": "23°C",
-      "resolved": "22°C",
-      "payout": 0,
-      "target": "2026-11-29",
-      "mode": "polymarket_price_after_local_day_plus_6h"
-    },
-    {
-      "account": "hong_kong_d1",
-      "result": "lost",
-      "bucket": "23°C",
-      "resolved": "22°C",
-      "payout": 0,
-      "target": "2026-11-29",
-      "mode": "polymarket_price_after_local_day_plus_6h"
-    }
-  ],
+  "settled_this_run": [],
   "settlement_notes": [
-    "hong_kong_d3 2026-11-29: fallback settle YES≥0.9 → 22°C @ 1.0",
-    "london_d3: refused no_market conversion 2026-12-01 @ 0.032 (YES@0.032<0.25)",
-    "tokyo_d3: refused no_market conversion 2026-12-01 @ 0.22 (YES@0.22<0.25; edge=0.0133<0.12)",
-    "hong_kong_d1 2026-11-29: fallback settle YES≥0.9 → 22°C @ 1.0",
-    "hong_kong_d3: refused no_market conversion 2026-12-01 @ 0.48 (edge=-0.1937<0.12)",
-    "london_d2: refused no_market conversion 2026-12-01 @ 0.44 (edge=-0.0421<0.15)",
-    "tokyo_d2: refused no_market conversion 2026-12-01 @ 0.055 (YES@0.055<0.25)",
-    "hong_kong_d2: refused no_market conversion 2026-12-01 @ 0.2 (YES@0.2<0.25; edge=0.0817<0.15)"
+    "london_d3: refused no_market conversion 2026-12-02 @ 0.7 (edge=-0.0388<0.12)",
+    "tokyo_d3: refused no_market conversion 2026-12-02 @ 0.013 (YES@0.013<0.25)",
+    "hong_kong_d3: refused no_market conversion 2026-12-02 @ 0.51 (edge=-0.2215<0.12)",
+    "london_d2: refused no_market conversion 2026-12-02 @ 0.11 (YES@0.11<0.25)",
+    "tokyo_d2: refused no_market conversion 2026-12-02 @ 0.013 (YES@0.013<0.25)",
+    "hong_kong_d2: refused no_market conversion 2026-12-02 @ 0.51 (edge=-0.2588<0.15)"
   ],
   "missing_markets": [
     {
       "city": "london",
       "horizon": 2,
-      "target_date": "2026-12-02",
-      "expected_slug": "highest-temperature-in-london-on-december-2-2026"
-    },
-    {
-      "city": "london",
-      "horizon": 3,
       "target_date": "2026-12-03",
       "expected_slug": "highest-temperature-in-london-on-december-3-2026"
     },
     {
-      "city": "tokyo",
-      "horizon": 2,
-      "target_date": "2026-12-02",
-      "expected_slug": "highest-temperature-in-tokyo-on-december-2-2026"
+      "city": "london",
+      "horizon": 3,
+      "target_date": "2026-12-04",
+      "expected_slug": "highest-temperature-in-london-on-december-4-2026"
     },
     {
       "city": "tokyo",
-      "horizon": 3,
+      "horizon": 2,
       "target_date": "2026-12-03",
       "expected_slug": "highest-temperature-in-tokyo-on-december-3-2026"
     },
     {
+      "city": "tokyo",
+      "horizon": 3,
+      "target_date": "2026-12-04",
+      "expected_slug": "highest-temperature-in-tokyo-on-december-4-2026"
+    },
+    {
       "city": "hong_kong",
       "horizon": 2,
-      "target_date": "2026-12-02",
-      "expected_slug": "highest-temperature-in-hong-kong-on-december-2-2026"
+      "target_date": "2026-12-03",
+      "expected_slug": "highest-temperature-in-hong-kong-on-december-3-2026"
     },
     {
       "city": "hong_kong",
       "horizon": 3,
-      "target_date": "2026-12-03",
-      "expected_slug": "highest-temperature-in-hong-kong-on-december-3-2026"
+      "target_date": "2026-12-04",
+      "expected_slug": "highest-temperature-in-hong-kong-on-december-4-2026"
     }
   ],
   "bias_table": {
