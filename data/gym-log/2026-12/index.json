@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "month": "2026-12",
+  "sessions": [
+    {
+      "id": "20261202-session-1",
+      "date": "2026-12-02",
+      "session_type": "B_lower",
+      "file": "2026-12/2026-12-02-session-1.json",
+      "exercise_count": 4
+    }
+  ],
+  "updated_at": "2026-12-02T19:24:22+08:00",
+  "session_count": 1
+}

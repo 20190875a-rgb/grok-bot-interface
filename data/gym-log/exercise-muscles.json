@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-27T19:09:22+08:00",
+  "updated": "2026-12-02T19:24:22+08:00",
   "package": "body-muscles",
   "weight_defaults": {
     "main": 1.0,
@@ -13,7 +13,7 @@
     "bodyState": "Partial<Record<MuscleId, { intensity: 0-10, selected: boolean }>> shared across FRONT+BACK BodyCharts.",
     "alias_resolve": "Strip fullwidth/ASCII parentheses and Chinese suffixes, casefold, match against aliases then canonical keys. Prefer most specific canonical (Super high row / Iso-lateral incline low row) before generic Seated row."
   },
-  "changelog": "v3: more accurate roles — split Super high row vs Iso-lateral incline low row vs Cable/Seated row; biceps off lat-pulldown main; front delts off chest-press main; drop knee/elbow/foot joint ids; Technogym Upper Back rear-delt+mid-trap; fly=夾胸 only. Added Torso rotation (obliques main; abs supporting). Added Panatta Super Rowing Circular (mid+lower lats + mid traps main; upper lats, rear delts, biceps, lower traps supporting).",
+  "changelog": "v3: more accurate roles — split Super high row vs Iso-lateral incline low row vs Cable/Seated row; biceps off lat-pulldown main; front delts off chest-press main; drop knee/elbow/foot joint ids; Technogym Upper Back rear-delt+mid-trap; fly=夾胸 only. Added Torso rotation (obliques main; abs supporting). Added Panatta Super Rowing Circular (mid+lower lats + mid traps main; upper lats, rear delts, biceps, lower traps supporting). Added Hack squat (quads + glute max main; hamstrings/adductors supporting; no erectors, back-supported machine).",
   "exercises": {
     "Chest press": {
       "aliases": [
@@ -924,6 +924,33 @@
         "traps-lower-right"
       ],
       "notes": "Panatta Super Rowing Machine Circular (1FW204): seated circular horizontal row for mid-back thickness. Official target lats; circular path also emphasizes mid traps/rhomboids and limits biceps. Default map same pattern as Cable/Seated row (mid+lower lats + mid traps primary). Seat lower biases mid/upper traps + rear delts; seat higher biases mid/lower traps + lats.",
+      "weight_main": 1.0,
+      "weight_supporting": 0.4
+    },
+    "Hack squat": {
+      "aliases": [
+        "Hack Squat",
+        "hack squat",
+        "Hack squat",
+        "Machine hack squat",
+        "hack squat machine",
+        "Hack squat machine"
+      ],
+      "main": [
+        "quads-left",
+        "quads-right",
+        "gluteus-maximus-left",
+        "gluteus-maximus-right"
+      ],
+      "supporting": [
+        "hamstrings-medial-left",
+        "hamstrings-medial-right",
+        "hamstrings-lateral-left",
+        "hamstrings-lateral-right",
+        "adductors-left",
+        "adductors-right"
+      ],
+      "notes": "Machine hack squat (back typically supported): quads + glute max primary; hamstrings/adductors assist. Guided/back-supported path typically less axial/erector load than a standing squat; same primary pattern as Pendulum squat.",
       "weight_main": 1.0,
       "weight_supporting": 0.4
     }
