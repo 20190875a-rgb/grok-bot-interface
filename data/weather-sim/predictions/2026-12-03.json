@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-03",
+  "as_of_utc": "2026-12-03T00:52:31Z",
+  "as_of_hkt": "2026-12-03 08:52 HKT",
+  "forecast_provider": "Open-Meteo",
+  "model_sources": [
+    "ecmwf_ifs025",
+    "gfs_seamless",
+    "icon_seamless"
+  ],
+  "strategy": "v3.2",
+  "cities": {
+    "london": {
+      "station": "EGLC",
+      "horizons": {
+        "d1": {
+          "target_local_date": "2026-12-04",
+          "raw_predicted_tmax_c": 11.67,
+          "bias_c": -0.22,
+          "predicted_tmax_c": 11.89,
+          "predicted_bucket": "12°C",
+          "model_sources": {
+            "ecmwf_ifs025": 12.0,
+            "gfs_seamless": 11.5,
+            "icon_seamless": 11.5
+          },
+          "ensemble_stdev_c": 0.24,
+          "ensemble_spread_c": 0.5,
+          "confidence": 0.71,
+          "model_p": 0.8267,
+          "edge": 0.3467,
+          "strategy": "v3.2",
+          "notes": "v3.2 Bias-corrected 11.67→11.89°C (bias -0.22); edge 0.3467: model_p=0.8267 > YES@0.48+0.1; YES>=0.25; bought YES 12°C",
+          "market_slug": "highest-temperature-in-london-on-december-4-2026"
+        },
+        "d2": {
+          "target_local_date": "2026-12-05",
+          "raw_predicted_tmax_c": 9.23,
+          "bias_c": -0.28,
+          "predicted_tmax_c": 9.51,
+          "predicted_bucket": "10°C",
+          "model_sources": {
+            "ecmwf_ifs025": 7.9,
+            "gfs_seamless": 10.7,
+            "icon_seamless": 9.1
+          },
+          "ensemble_stdev_c": 1.15,
+          "ensemble_spread_c": 2.8,
+          "confidence": 0.58,
+          "model_p": 0.2631,
+          "edge": null,
+          "strategy": "v3.2",
+          "notes": "Paper prediction only; bankroll not deducted until market exists",
+          "market_slug": null
+        },
+        "d3": {
+          "target_local_date": "2026-12-06",
+          "raw_predicted_tmax_c": 8.93,
+          "bias_c": -0.27,
+          "predicted_tmax_c": 9.2,
+          "predicted_bucket": "9°C",
+          "model_sources": {
+            "ecmwf_ifs025": 8.6,
+            "gfs_seamless": 9.2,
+            "icon_seamless": 9.0
+          },
+          "ensemble_stdev_c": 0.25,
+          "ensemble_spread_c": 0.6,
+          "confidence": 0.71,
+          "model_p": 0.7816,
+          "edge": null,
+          "strategy": "v3.2",
+          "notes": "Paper prediction only; bankroll not deducted until market exists",
+          "market_slug": null
+        }
+      }
+    },
+    "tokyo": {
+      "station": "RJTT",
+      "horizons": {
+        "d1": {
+          "target_local_date": "2026-12-04",
+          "raw_predicted_tmax_c": 15.43,
+          "bias_c": -0.39,
+          "predicted_tmax_c": 15.82,
+          "predicted_bucket": "16°C",
+          "model_sources": {
+            "ecmwf_ifs025": 14.7,
+            "gfs_seamless": 16.4,
+            "icon_seamless": 15.2
+          },
+          "ensemble_stdev_c": 0.71,
+          "ensemble_spread_c": 1.7,
+          "confidence": 0.64,
+          "model_p": 0.4349,
+          "edge": -0.0951,
+          "strategy": "v3.2",
+          "notes": "v3.2 Bias-corrected 15.43→15.82°C (bias -0.39); no fill model_p=0.4349 vs YES@0.53 (edge=-0.0951 need>=0.1)",
+          "market_slug": "highest-temperature-in-tokyo-on-december-4-2026"
+        },
+        "d2": {
+          "target_local_date": "2026-12-05",
+          "raw_predicted_tmax_c": 16.87,
+          "bias_c": -0.13,
+          "predicted_tmax_c": 17.0,
+          "predicted_bucket": "17°C",
+          "model_sources": {
+            "ecmwf_ifs025": 16.6,
+            "gfs_seamless": 17.6,
+            "icon_seamless": 16.4
+          },
+          "ensemble_stdev_c": 0.52,
+          "ensemble_spread_c": 1.2,
+          "confidence": 0.67,
+          "model_p": 0.5953,
+          "edge": null,
+          "strategy": "v3.2",
+          "notes": "Paper prediction only; bankroll not deducted until market exists",
+          "market_slug": null
+        },
+        "d3": {
+          "target_local_date": "2026-12-06",
+          "raw_predicted_tmax_c": 20.43,
+          "bias_c": -0.29,
+          "predicted_tmax_c": 20.72,
+          "predicted_bucket": "21°C",
+          "model_sources": {
+            "ecmwf_ifs025": 20.7,
+            "gfs_seamless": 20.1,
+            "icon_seamless": 20.5
+          },
+          "ensemble_stdev_c": 0.25,
+          "ensemble_spread_c": 0.6,
+          "confidence": 0.71,
+          "model_p": 0.7223,
+          "edge": null,
+          "strategy": "v3.2",
+          "notes": "Paper prediction only; bankroll not deducted until market exists",
+          "market_slug": null
+        }
+      }
+    },
+    "hong_kong": {
+      "station": "VHHH",
+      "horizons": {
+        "d1": {
+          "target_local_date": "2026-12-04",
+          "raw_predicted_tmax_c": 24.73,
+          "bias_c": -0.41,
+          "predicted_tmax_c": 25.14,
+          "predicted_bucket": "25°C",
+          "model_sources": {
+            "ecmwf_ifs025": 25.7,
+            "gfs_seamless": 23.6,
+            "icon_seamless": 24.9
+          },
+          "ensemble_stdev_c": 0.87,
+          "ensemble_spread_c": 2.1,
+          "confidence": 0.62,
+          "model_p": 0.3631,
+          "edge": -0.2169,
+          "strategy": "v3.2",
+          "notes": "v3.2 Bias-corrected 24.73→25.14°C (bias -0.41); no fill model_p=0.3631 vs YES@0.58 (edge=-0.2169 need>=0.1)",
+          "market_slug": "highest-temperature-in-hong-kong-on-december-4-2026"
+        },
+        "d2": {
+          "target_local_date": "2026-12-05",
+          "raw_predicted_tmax_c": 25.87,
+          "bias_c": -0.92,
+          "predicted_tmax_c": 26.79,
+          "predicted_bucket": "27°C",
+          "model_sources": {
+            "ecmwf_ifs025": 27.2,
+            "gfs_seamless": 23.5,
+            "icon_seamless": 26.9
+          },
+          "ensemble_stdev_c": 1.68,
+          "ensemble_spread_c": 3.7,
+          "confidence": 0.5,
+          "model_p": 0.2117,
+          "edge": null,
+          "strategy": "v3.2",
+          "notes": "Paper prediction only; bankroll not deducted until market exists",
+          "market_slug": null
+        },
+        "d3": {
+          "target_local_date": "2026-12-06",
+          "raw_predicted_tmax_c": 26.4,
+          "bias_c": -0.82,
+          "predicted_tmax_c": 27.22,
+          "predicted_bucket": "27°C",
+          "model_sources": {
+            "ecmwf_ifs025": 27.6,
+            "gfs_seamless": 24.1,
+            "icon_seamless": 27.5
+          },
+          "ensemble_stdev_c": 1.63,
+          "ensemble_spread_c": 3.5,
+          "confidence": 0.51,
+          "model_p": 0.2232,
+          "edge": null,
+          "strategy": "v3.2",
+          "notes": "Paper prediction only; bankroll not deducted until market exists",
+          "market_slug": null
+        }
+      }
+    }
+  }
+}

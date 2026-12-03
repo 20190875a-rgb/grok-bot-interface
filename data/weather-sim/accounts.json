@@ -4,9 +4,9 @@
     "city": "london",
     "horizon": 1,
     "horizon_tag": "d1",
-    "bankroll": 845.6582,
+    "bankroll": 927.4764,
     "starting_bankroll": 1000,
-    "bets_won": 5,
+    "bets_won": 6,
     "bets_lost": 5,
     "history": [
       {
@@ -88,6 +88,14 @@
         "resolved": "5°C",
         "stake": 100,
         "payout": 0
+      },
+      {
+        "target_date": "2026-12-01",
+        "result": "won",
+        "bucket": "13°C",
+        "resolved": "13°C",
+        "stake": 100,
+        "payout": 181.8182
       }
     ],
     "reset_at": "2026-10-26 17:31 HKT",
@@ -98,7 +106,7 @@
     "city": "london",
     "horizon": 2,
     "horizon_tag": "d2",
-    "bankroll": 600.0,
+    "bankroll": 500.0,
     "starting_bankroll": 1000,
     "bets_won": 0,
     "bets_lost": 4,
