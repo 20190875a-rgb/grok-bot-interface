@@ -1,67 +1,76 @@
 {
-  "last_run": "2026-12-03T00:52:31Z",
-  "last_run_hkt": "2026-12-03 08:52 HKT",
+  "last_run": "2026-12-04T00:46:57Z",
+  "last_run_hkt": "2026-12-04 08:46 HKT",
   "run_type": "daily_settle_predict_bet",
   "strategy": "v3.2",
-  "predictions_file": "predictions/2026-12-03.json",
-  "open_bets": 4,
+  "predictions_file": "predictions/2026-12-04.json",
+  "open_bets": 2,
   "no_market_bets": 65,
-  "total_staked_in_open": 400,
+  "total_staked_in_open": 200,
   "settled_this_run": [
     {
-      "account": "london_d1",
-      "result": "won",
-      "bucket": "13°C",
-      "resolved": "13°C",
-      "payout": 181.8182,
-      "target": "2026-12-01",
+      "account": "tokyo_d2",
+      "result": "lost",
+      "bucket": "19°C",
+      "resolved": "20°C",
+      "payout": 0,
+      "target": "2026-12-03",
+      "mode": "polymarket_official"
+    },
+    {
+      "account": "tokyo_d1",
+      "result": "lost",
+      "bucket": "19°C",
+      "resolved": "20°C",
+      "payout": 0,
+      "target": "2026-12-03",
       "mode": "polymarket_official"
     }
   ],
   "settlement_notes": [
-    "london_d3: refused no_market conversion 2026-12-04 @ 0.33 (edge=0.0679<0.12)",
-    "tokyo_d3: refused no_market conversion 2026-12-04 @ 0.53 (edge=-0.1814<0.12)",
-    "hong_kong_d3: refused no_market conversion 2026-12-04 @ 0.28 (edge=0.0644<0.12)",
-    "london_d2: converted no_market to open for 2026-12-04 @ 0.33 edge=0.228",
-    "tokyo_d2: refused no_market conversion 2026-12-04 @ 0.084 (YES@0.084<0.25)",
-    "hong_kong_d2: refused no_market conversion 2026-12-04 @ 0.58 (edge=0.0516<0.15)"
+    "london_d3: refused no_market conversion 2026-12-05 @ 0.32 (edge=-0.0045<0.12)",
+    "tokyo_d3: refused no_market conversion 2026-12-05 @ 0.24 (YES@0.24<0.25)",
+    "hong_kong_d3: refused no_market conversion 2026-12-05 @ 0.54 (edge=-0.3326<0.12)",
+    "london_d2: refused no_market conversion 2026-12-05 @ 0.43 (edge=-0.1669<0.15)",
+    "tokyo_d2: refused no_market conversion 2026-12-05 @ 0.48 (edge=0.1153<0.15)",
+    "hong_kong_d2: refused no_market conversion 2026-12-05 @ 0.3 (edge=-0.0883<0.15)"
   ],
   "missing_markets": [
     {
       "city": "london",
       "horizon": 2,
-      "target_date": "2026-12-05",
-      "expected_slug": "highest-temperature-in-london-on-december-5-2026"
-    },
-    {
-      "city": "london",
-      "horizon": 3,
       "target_date": "2026-12-06",
       "expected_slug": "highest-temperature-in-london-on-december-6-2026"
     },
     {
-      "city": "tokyo",
-      "horizon": 2,
-      "target_date": "2026-12-05",
-      "expected_slug": "highest-temperature-in-tokyo-on-december-5-2026"
+      "city": "london",
+      "horizon": 3,
+      "target_date": "2026-12-07",
+      "expected_slug": "highest-temperature-in-london-on-december-7-2026"
     },
     {
       "city": "tokyo",
-      "horizon": 3,
+      "horizon": 2,
       "target_date": "2026-12-06",
       "expected_slug": "highest-temperature-in-tokyo-on-december-6-2026"
     },
     {
+      "city": "tokyo",
+      "horizon": 3,
+      "target_date": "2026-12-07",
+      "expected_slug": "highest-temperature-in-tokyo-on-december-7-2026"
+    },
+    {
       "city": "hong_kong",
       "horizon": 2,
-      "target_date": "2026-12-05",
-      "expected_slug": "highest-temperature-in-hong-kong-on-december-5-2026"
+      "target_date": "2026-12-06",
+      "expected_slug": "highest-temperature-in-hong-kong-on-december-6-2026"
     },
     {
       "city": "hong_kong",
       "horizon": 3,
-      "target_date": "2026-12-06",
-      "expected_slug": "highest-temperature-in-hong-kong-on-december-6-2026"
+      "target_date": "2026-12-07",
+      "expected_slug": "highest-temperature-in-hong-kong-on-december-7-2026"
     }
   ],
   "bias_table": {
@@ -70,16 +79,16 @@
       "mean_err_c": -0.22
     },
     "tokyo_d1": {
-      "n": 31,
-      "mean_err_c": -0.39
+      "n": 32,
+      "mean_err_c": -0.41
     },
     "london_d2": {
       "n": 39,
       "mean_err_c": -0.28
     },
     "tokyo_d2": {
-      "n": 31,
-      "mean_err_c": -0.13
+      "n": 32,
+      "mean_err_c": -0.16
     },
     "hong_kong_d1": {
       "n": 17,

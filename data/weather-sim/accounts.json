@@ -233,7 +233,7 @@
     "bankroll": 419.5804,
     "starting_bankroll": 1000,
     "bets_won": 2,
-    "bets_lost": 7,
+    "bets_lost": 8,
     "history": [
       {
         "target_date": "2026-10-28",
@@ -306,6 +306,14 @@
         "resolved": "15°C",
         "stake": 100,
         "payout": 0
+      },
+      {
+        "target_date": "2026-12-03",
+        "result": "lost",
+        "bucket": "19°C",
+        "resolved": "20°C",
+        "stake": 100,
+        "payout": 0
       }
     ],
     "reset_at": "2026-10-26 17:31 HKT",
@@ -319,7 +327,7 @@
     "bankroll": 584.4156,
     "starting_bankroll": 1000,
     "bets_won": 2,
-    "bets_lost": 7,
+    "bets_lost": 8,
     "history": [
       {
         "target_date": "2026-10-28",
@@ -390,6 +398,14 @@
         "result": "lost",
         "bucket": "14°C",
         "resolved": "15°C",
+        "stake": 100,
+        "payout": 0
+      },
+      {
+        "target_date": "2026-12-03",
+        "result": "lost",
+        "bucket": "19°C",
+        "resolved": "20°C",
         "stake": 100,
         "payout": 0
       }
