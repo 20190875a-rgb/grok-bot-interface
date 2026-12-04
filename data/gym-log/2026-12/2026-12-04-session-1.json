@@ -1,0 +1,46 @@
+{
+  "id": "20261204-session-1",
+  "logged_at": "2026-12-04T19:27:42+08:00",
+  "date": "2026-12-04",
+  "session_type": "A1_chest_bias",
+  "rest_between_sets": null,
+  "notes": "12/04 按建議日期做 A1：Panatta pullover／Super high row／ISO lateral incline press／Cable row／Cable triceps 各3，Biceps curl 2。額外／替代：Panatta pullover、Cable row（膊頭闊把手）、Cable triceps、Biceps curl。冇做 Standing chest fly、Lat pulldown、Lateral raise。",
+  "exercises": [
+    {
+      "name": "Panatta pullover",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Pullover"
+    },
+    {
+      "name": "Super high row",
+      "sets": 3,
+      "reps": null,
+      "notes": null
+    },
+    {
+      "name": "ISO lateral incline press",
+      "sets": 3,
+      "reps": null,
+      "notes": null
+    },
+    {
+      "name": "Cable row",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 膊頭闊把手（闊把手／膊頭闊度）"
+    },
+    {
+      "name": "Cable triceps",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Triceps cable；計劃以外"
+    },
+    {
+      "name": "Biceps curl",
+      "sets": 2,
+      "reps": null,
+      "notes": "計劃以外"
+    }
+  ]
+}

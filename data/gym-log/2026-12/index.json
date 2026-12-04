@@ -8,8 +8,15 @@
       "session_type": "B_lower",
       "file": "2026-12/2026-12-02-session-1.json",
       "exercise_count": 4
+    },
+    {
+      "id": "20261204-session-1",
+      "date": "2026-12-04",
+      "session_type": "A1_chest_bias",
+      "file": "2026-12/2026-12-04-session-1.json",
+      "exercise_count": 6
     }
   ],
-  "updated_at": "2026-12-02T19:24:22+08:00",
-  "session_count": 1
+  "updated_at": "2026-12-04T19:27:42+08:00",
+  "session_count": 2
 }
