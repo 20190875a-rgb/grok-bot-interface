@@ -1,0 +1,40 @@
+{
+  "id": "20261205-session-1",
+  "logged_at": "2026-12-05T19:58:01+08:00",
+  "date": "2026-12-05",
+  "session_type": "B_lower",
+  "rest_between_sets": null,
+  "notes": "12/05 提早一日做 B（原建議約 12/06）：Panatta Super Squat 3（替代 Leg press）、3D Multi Abduction 3（替代 Hip abduction）、Core crunch 2、Standing calf raise 3、Lateral raise 3（計劃以外）。冇做 Lying leg curl、Seated leg extension、Panatta Master Gluteus。同日稍早喺 MOS1 驗身。",
+  "exercises": [
+    {
+      "name": "Panatta Super Squat",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Super squat；替代 Leg press"
+    },
+    {
+      "name": "3D Multi Abduction",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 3d multi abduction；替代 Hip abduction"
+    },
+    {
+      "name": "Core crunch",
+      "sets": 2,
+      "reps": null,
+      "notes": null
+    },
+    {
+      "name": "Standing calf raise",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Standing calf"
+    },
+    {
+      "name": "Lateral raise",
+      "sets": 3,
+      "reps": null,
+      "notes": "計劃以外"
+    }
+  ]
+}

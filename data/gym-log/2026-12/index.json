@@ -15,8 +15,15 @@
       "session_type": "A1_chest_bias",
       "file": "2026-12/2026-12-04-session-1.json",
       "exercise_count": 6
+    },
+    {
+      "id": "20261205-session-1",
+      "date": "2026-12-05",
+      "session_type": "B_lower",
+      "file": "2026-12/2026-12-05-session-1.json",
+      "exercise_count": 5
     }
   ],
-  "updated_at": "2026-12-04T19:27:42+08:00",
-  "session_count": 2
+  "updated_at": "2026-12-05T19:58:01+08:00",
+  "session_count": 3
 }
