@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "updated_at": "2026-10-27T11:32:27+08:00",
+  "updated_at": "2026-12-06T01:48:00+08:00",
   "split": "A1_chest_bias / B_lower / A2_back_bias / B_lower",
   "rule": "偏只代表該日份量較多，另一肌群照做，不是不做。",
-  "heatmap_notes": "2026-10-27：胸／闊背／股四頭偏高；側三角、腹、臀中、腘繩、小腿、後三角／中斜方偏低。A2 多用 Super high row + Upper back + Lateral raise；B 加強 curl／abduction／calf／crunch。",
+  "heatmap_notes": "2026-10-27：胸／闊背／股四頭偏高；側三角、腹、臀中、腘繩、小腿、後三角／中斜方偏低。A2 多用 Super high row + Upper back + Lateral raise；B 加強 curl／abduction／calf／crunch。 2026-12-06：A1 加返 Shoulder press 2；A1／A2 嘅 Lateral raise 一定做（A1 2、A2 3），不可用其他動作完全取代。",
   "A1_chest_bias": {
     "exercises": [
       {
@@ -35,11 +35,18 @@
         "notes": "闊背已夠，保持 2"
       },
       {
+        "name": "Shoulder press",
+        "sets": 2,
+        "reps": "8-12",
+        "priority": "accessory",
+        "notes": "加返膊頭（前＋側）；incline press 已打前束，只做 2 組"
+      },
+      {
         "name": "Lateral raise",
         "sets": 2,
         "reps": "12-15",
         "priority": "accessory",
-        "notes": "側三角缺口；可取代部分 Shoulder press"
+        "notes": "側三角缺口；A 日一定做，不可用其他動作完全取代"
       }
     ]
   },
@@ -78,7 +85,7 @@
         "sets": 3,
         "reps": "12-15",
         "priority": "accessory",
-        "notes": "側三角缺口"
+        "notes": "側三角缺口；A 日一定做，不可用其他動作完全取代"
       }
     ]
   },
