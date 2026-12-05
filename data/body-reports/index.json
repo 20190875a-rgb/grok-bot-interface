@@ -3,7 +3,7 @@
   "label": "body-reports",
   "timezone": "Asia/Hong_Kong",
   "cadence": "monthly",
-  "updated_at": "2026-11-12 18:26:13",
+  "updated_at": "2026-12-05 19:04:29",
   "schema_note": "Full Tanita fields in metrics + table[] for UI; raw/ keeps API payload; numbers as numbers, null if missing.",
   "reports": [
     {
@@ -63,6 +63,21 @@
       "raw_file": "raw/2026-11-12-89483.json",
       "report_url": "https://efx24healthscore.com/tanita/report/?venue_id=SM1&player_id=89483&language=tc",
       "source_url": "https://efx24healthscore.com/tanita/report/?venue_id=SM1&player_id=89483&language=tc"
+    },
+    {
+      "id": "2026-12-05-MOS1-96496",
+      "measured_at": "2026-12-05 19:04:29",
+      "venue_id": "MOS1",
+      "player_id": "96496",
+      "weight_kg": 60.3,
+      "fat_percent": 18,
+      "muscle_kg": 46.8,
+      "smm_kg": 24.7,
+      "bmi": 19.2,
+      "file": "2026.json",
+      "raw_file": "raw/2026-12-05-96496.json",
+      "report_url": "https://efx24healthscore.com/tanita/report/?venue_id=MOS1&player_id=96496&language=tc",
+      "source_url": "https://efx24healthscore.com/tanita/report/?venue_id=MOS1&player_id=96496&language=tc"
     }
   ]
 }
