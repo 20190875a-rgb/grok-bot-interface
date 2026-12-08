@@ -1,0 +1,46 @@
+{
+  "id": "20261208-session-1",
+  "logged_at": "2026-12-08T19:35:31+08:00",
+  "date": "2026-12-08",
+  "session_type": "A2_back_bias",
+  "rest_between_sets": null,
+  "notes": "12/08 遲一日做 A2（原建議約 12/07）：Super high row／Upper back／Lat pulldown／Cable row（窄手把）／Lateral raise（用戶寫 standing fly，當站立側平舉）／Cable triceps 各3。Lat pulldown + Cable row（窄手把）代替計劃 Iso-lateral incline low row。額外 Cable triceps（計劃以外）。有做 Upper back 同 Lateral raise（A 日一定做）。冇做 ISO lateral incline press。",
+  "exercises": [
+    {
+      "name": "Super high row",
+      "sets": 3,
+      "reps": null,
+      "notes": null
+    },
+    {
+      "name": "Upper back",
+      "sets": 3,
+      "reps": null,
+      "notes": null
+    },
+    {
+      "name": "Lat pulldown",
+      "sets": 3,
+      "reps": null,
+      "notes": null
+    },
+    {
+      "name": "Cable row",
+      "sets": 3,
+      "reps": null,
+      "notes": "窄手把（窄把手）"
+    },
+    {
+      "name": "Lateral raise",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 standing fly；當 Standing lateral raise／站立側平舉"
+    },
+    {
+      "name": "Cable triceps",
+      "sets": 3,
+      "reps": null,
+      "notes": "計劃以外"
+    }
+  ]
+}
