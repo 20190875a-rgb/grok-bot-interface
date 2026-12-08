@@ -168,9 +168,9 @@
     "city": "london",
     "horizon": 3,
     "horizon_tag": "d3",
-    "bankroll": 925.8088,
+    "bankroll": 1092.4755,
     "starting_bankroll": 1000,
-    "bets_won": 4,
+    "bets_won": 5,
     "bets_lost": 4,
     "history": [
       {
@@ -236,6 +236,14 @@
         "resolved": "12°C",
         "stake": 100,
         "payout": 0
+      },
+      {
+        "target_date": "2026-12-06",
+        "result": "won",
+        "bucket": "9°C",
+        "resolved": "9°C",
+        "stake": 100,
+        "payout": 166.6667
       }
     ],
     "reset_at": "2026-10-26 17:31 HKT",
@@ -343,7 +351,7 @@
     "bankroll": 484.4156,
     "starting_bankroll": 1000,
     "bets_won": 2,
-    "bets_lost": 8,
+    "bets_lost": 9,
     "history": [
       {
         "target_date": "2026-10-28",
@@ -424,6 +432,14 @@
         "resolved": "20°C",
         "stake": 100,
         "payout": 0
+      },
+      {
+        "target_date": "2026-12-07",
+        "result": "lost",
+        "bucket": "14°C",
+        "resolved": "15°C",
+        "stake": 100,
+        "payout": 0
       }
     ],
     "reset_at": "2026-10-26 17:31 HKT",
@@ -434,7 +450,7 @@
     "city": "tokyo",
     "horizon": 3,
     "horizon_tag": "d3",
-    "bankroll": 997.3814,
+    "bankroll": 897.3814,
     "starting_bankroll": 1000,
     "bets_won": 2,
     "bets_lost": 4,
