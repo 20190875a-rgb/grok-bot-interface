@@ -1,0 +1,40 @@
+{
+  "id": "20261209-session-1",
+  "logged_at": "2026-12-09T19:30:26+08:00",
+  "date": "2026-12-09",
+  "session_type": "B_lower",
+  "rest_between_sets": null,
+  "notes": "12/09 提早一日做 B（原建議約 12/10）。Hack squat 3（代替 Leg press）、3D Multi Abduction 4（代替 Hip abduction；之後更正由 3 改 4）、Lying leg curl 3（用戶寫 Laying leg curl；計劃 3，做到）、Standing calf raise 3、Leg extension 3（計劃 2）。冇做 Panatta Master Gluteus、Core crunch。",
+  "exercises": [
+    {
+      "name": "Hack squat",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Hack squat；代替計劃 Leg press"
+    },
+    {
+      "name": "3D Multi Abduction",
+      "sets": 4,
+      "reps": null,
+      "notes": "用戶寫 3d multi abduction；代替計劃 Hip abduction；之後更正實際做 4 組"
+    },
+    {
+      "name": "Leg curl",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Laying leg curl；當 Lying leg curl；計劃 3，今次做到 3"
+    },
+    {
+      "name": "Standing calf raise",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Standing calf"
+    },
+    {
+      "name": "Leg extension",
+      "sets": 3,
+      "reps": null,
+      "notes": "計劃建議 2，實際做 3"
+    }
+  ]
+}

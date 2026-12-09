@@ -1,82 +1,79 @@
 {
   "version": 3,
-  "generated_at": "2026-12-08T19:35:31+08:00",
-  "based_on_session_id": "20261208-session-1",
-  "based_on_date": "2026-12-08",
-  "based_on_session_type": "A2_back_bias",
-  "session_type": "B_lower",
-  "split_label": "B · Lower (heatmap refine)",
-  "suggested_date": "2026-12-10",
-  "suggested_date_note": "12/08 A2 完（原建議約 12/07，遲一日）；下一次 B 約 2026-12-10。之後再 A1。",
+  "generated_at": "2026-12-09T19:30:26+08:00",
+  "based_on_session_id": "20261209-session-1",
+  "based_on_date": "2026-12-09",
+  "based_on_session_type": "B_lower",
+  "session_type": "A1_chest_bias",
+  "split_label": "A1 · Chest bias (heatmap refine)",
+  "suggested_date": "2026-12-11",
+  "suggested_date_note": "12/09 B 完（原建議約 12/10，早一日）；下一次 A1 偏胸約 2026-12-11。之後再 B。",
   "duration_min": {
     "full": 50,
     "short": 25
   },
   "rest_between_sets": "~1 min（你慣短休）",
   "goals": [
-    "腘繩 curl 優先留 2–3 組",
-    "compound 蹲／leg press",
-    "臀中／小腿；短休"
+    "偏胸：incline press + fly",
+    "背照做：Super high row 3，Lat pulldown 2",
+    "A1 Shoulder press 2",
+    "Lateral raise 一定做"
   ],
   "rotation_note": "順序：A1 偏胸 → B → A2 偏背 → B → 循環",
   "exercises": [
     {
-      "name": "Leg press",
+      "name": "ISO lateral incline press",
       "sets": 3,
       "reps": "8-12",
-      "notes": "compound"
+      "notes": "胸主"
     },
     {
-      "name": "Lying leg curl",
+      "name": "Standing chest fly",
+      "sets": 3,
+      "reps": "10-15",
+      "notes": "胸主"
+    },
+    {
+      "name": "Super high row",
       "sets": 3,
       "reps": "8-12",
-      "notes": "腘繩；近排常跳過，優先留"
+      "notes": "背照做；補後三角／斜方"
     },
     {
-      "name": "Hip abduction",
-      "sets": 3,
-      "reps": "12-15",
-      "notes": "臀中"
-    },
-    {
-      "name": "Standing calf raise",
-      "sets": 3,
-      "reps": "10-15"
-    },
-    {
-      "name": "Seated leg extension",
+      "name": "Lat pulldown",
       "sets": 2,
-      "reps": "10-12",
-      "notes": "股四頭已高 → 2 sets"
+      "reps": "8-12",
+      "notes": "闊背已夠，保持 2"
     },
     {
-      "name": "Panatta Master Gluteus",
+      "name": "Shoulder press",
       "sets": 2,
-      "reps": "10-15"
+      "reps": "8-12",
+      "notes": "加返膊頭（前＋側）；incline press 已打前束，只做 2 組"
     },
     {
-      "name": "Core crunch",
+      "name": "Lateral raise",
       "sets": 2,
       "reps": "12-15",
-      "notes": "腹"
+      "notes": "側三角缺口；A 日一定做，不可用其他動作完全取代"
     }
   ],
   "short_version": [
     {
-      "name": "Leg press",
+      "name": "ISO lateral incline press",
       "sets": 3,
       "reps": "8-12"
     },
     {
-      "name": "Lying leg curl",
+      "name": "Standing chest fly",
       "sets": 3,
-      "reps": "8-12"
+      "reps": "10-15"
     },
     {
-      "name": "Hip abduction",
-      "sets": 2,
-      "reps": "12-15"
+      "name": "Super high row",
+      "sets": 3,
+      "reps": "8-12"
     }
   ],
-  "notes": "B 優先留 Lying leg curl 2–3；蹲／Hack／Super squat 唔好取代 curl。A1 已加 Shoulder press 2；唔使喺 B 加膊頭。"
+  "notes": "A1 加咗 Shoulder press 2；Lateral raise 一定做，不可用其他動作完全取代。"
 }
