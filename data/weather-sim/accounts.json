@@ -450,9 +450,9 @@
     "city": "tokyo",
     "horizon": 3,
     "horizon_tag": "d3",
-    "bankroll": 897.3814,
+    "bankroll": 1101.463,
     "starting_bankroll": 1000,
-    "bets_won": 2,
+    "bets_won": 3,
     "bets_lost": 4,
     "history": [
       {
@@ -502,6 +502,14 @@
         "resolved": "14°C",
         "stake": 100,
         "payout": 0
+      },
+      {
+        "target_date": "2026-12-09",
+        "result": "won",
+        "bucket": "15°C",
+        "resolved": "15°C",
+        "stake": 100,
+        "payout": 204.0816
       }
     ],
     "reset_at": "2026-10-26 17:31 HKT",
