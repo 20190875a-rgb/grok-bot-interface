@@ -1,0 +1,40 @@
+{
+  "id": "20261212-session-1",
+  "logged_at": "2026-12-13T00:07:41+08:00",
+  "date": "2026-12-12",
+  "session_type": "A1_chest_bias",
+  "rest_between_sets": null,
+  "notes": "12/12 做 A1（原建議約 12/11，遲一日；12/13 00:06 先報，當 12/12 晚）。Super incline chest press 3（當 ISO lateral incline press）、Super lat pulldown circular 3（Panatta 1FW101，當 Lat pulldown；唔係 Super Rowing Circular）、Shoulder press 3（計劃 2）、Standing chest fly 3、Lateral raise 3（計劃 2，A 日一定做，有做）。冇做 Super high row。",
+  "exercises": [
+    {
+      "name": "ISO lateral incline press",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Super incline chest press；Panatta Super Inclined Chest Press，當 incline chest press"
+    },
+    {
+      "name": "Lat pulldown",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Super lat pulldown circular；Panatta Super Lat Pulldown Circular（1FW101），當 Lat pulldown；唔係 Super Rowing Circular。計劃 2，實際 3"
+    },
+    {
+      "name": "Shoulder press",
+      "sets": 3,
+      "reps": null,
+      "notes": "計劃建議 2，實際做 3"
+    },
+    {
+      "name": "Standing chest fly",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Standing chest flies"
+    },
+    {
+      "name": "Lateral raise",
+      "sets": 3,
+      "reps": null,
+      "notes": "計劃建議 2，實際做 3；A 日一定做，今次有做"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-02T19:24:22+08:00",
+  "updated": "2026-12-13T00:07:41+08:00",
   "package": "body-muscles",
   "weight_defaults": {
     "main": 1.0,
@@ -45,7 +45,10 @@
         "ISO lateral incline press",
         "Incline chest press",
         "incline chest press",
-        "Iso lateral incline press"
+        "Iso lateral incline press",
+        "Super incline chest press",
+        "Super Inclined Chest Press",
+        "super incline chest press"
       ],
       "main": [
         "chest-upper-left",
@@ -129,7 +132,10 @@
         "Lat pulldown（下拉）",
         "lat pulldown（高位下拉）",
         "Lat Pulldown",
-        "Lateral pulldown"
+        "Lateral pulldown",
+        "Super lat pulldown circular",
+        "Super Lat Pulldown Circular",
+        "super lat pulldown circular"
       ],
       "main": [
         "lats-upper-left",
