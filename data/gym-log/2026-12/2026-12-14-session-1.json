@@ -1,0 +1,40 @@
+{
+  "id": "20261214-session-1",
+  "logged_at": "2026-12-14T18:45:32+08:00",
+  "date": "2026-12-14",
+  "session_type": "B_lower",
+  "rest_between_sets": null,
+  "notes": "12/14 照建議日做 B（12/14 18:44 報）。Super leg press 45 degrees 3（當 45° Leg press）、3D Multi Abduction 3（代替 Hip abduction）、Leg curl 3（當 Lying leg curl；計劃 3，做到）、Leg extension 3（計劃 2）、Core crunch 2（用戶寫 Abdominal）。冇做 Standing calf raise、Panatta Master Gluteus。",
+  "exercises": [
+    {
+      "name": "Leg press",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Super leg press 45 degrees；當 45° leg press，對應計劃 Leg press"
+    },
+    {
+      "name": "3D Multi Abduction",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 3d multi abduction；代替計劃 Hip abduction"
+    },
+    {
+      "name": "Leg curl",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Leg curl；當 Lying leg curl；計劃 3，今次做到 3"
+    },
+    {
+      "name": "Leg extension",
+      "sets": 3,
+      "reps": null,
+      "notes": "計劃建議 2，實際做 3"
+    },
+    {
+      "name": "Core crunch",
+      "sets": 2,
+      "reps": null,
+      "notes": "用戶寫 Abdominal；當 Core crunch／腹肌機；計劃 2，做到"
+    }
+  ]
+}
