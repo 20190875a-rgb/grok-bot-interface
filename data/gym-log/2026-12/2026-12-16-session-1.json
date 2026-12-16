@@ -1,0 +1,46 @@
+{
+  "id": "20261216-session-1",
+  "logged_at": "2026-12-16T19:19:11+08:00",
+  "date": "2026-12-16",
+  "session_type": "A2_back_bias",
+  "rest_between_sets": null,
+  "notes": "12/16 照建議日做 A2（12/16 19:17 報）。ISO lateral incline press 2（計劃 2，做到）、Upper back 3、Lat pulldown 3（纜索 Lat pulldown，唔係 Life Fitness pulldown；代替計劃 Iso-lateral incline low row）、Super high row 3、Lateral raise 2（計劃 3；A 日一定做，今次有做 2）、Cable triceps 2（計劃以外；12/08 A2 都有）。",
+  "exercises": [
+    {
+      "name": "ISO lateral incline press",
+      "sets": 2,
+      "reps": null,
+      "notes": "計劃 2，做到 2"
+    },
+    {
+      "name": "Upper back",
+      "sets": 3,
+      "reps": null,
+      "notes": null
+    },
+    {
+      "name": "Lat pulldown",
+      "sets": 3,
+      "reps": null,
+      "notes": "纜索 Lat pulldown，唔係 Life Fitness pulldown；代替計劃 Iso-lateral incline low row"
+    },
+    {
+      "name": "Super high row",
+      "sets": 3,
+      "reps": null,
+      "notes": null
+    },
+    {
+      "name": "Lateral raise",
+      "sets": 2,
+      "reps": null,
+      "notes": "計劃建議 3，實際做 2；A 日一定做，今次有做"
+    },
+    {
+      "name": "Cable triceps",
+      "sets": 2,
+      "reps": null,
+      "notes": "計劃以外"
+    }
+  ]
+}

@@ -50,8 +50,15 @@
       "session_type": "B_lower",
       "file": "2026-12/2026-12-14-session-1.json",
       "exercise_count": 5
+    },
+    {
+      "id": "20261216-session-1",
+      "date": "2026-12-16",
+      "session_type": "A2_back_bias",
+      "file": "2026-12/2026-12-16-session-1.json",
+      "exercise_count": 6
     }
   ],
-  "updated_at": "2026-12-14T18:45:32+08:00",
-  "session_count": 7
+  "updated_at": "2026-12-16T19:19:11+08:00",
+  "session_count": 8
 }
