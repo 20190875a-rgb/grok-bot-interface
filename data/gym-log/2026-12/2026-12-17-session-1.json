@@ -1,0 +1,46 @@
+{
+  "id": "20261217-session-1",
+  "logged_at": "2026-12-17T18:55:35+08:00",
+  "date": "2026-12-17",
+  "session_type": "B_lower",
+  "rest_between_sets": null,
+  "notes": "12/17 提早一日做 B（原建議約 12/18；12/17 18:54 報）。Pendulum squat 3（代替計劃 Leg press）、Standing calf raise 2（用戶寫 Standing calf；計劃 3，做 2）、Hip abduction 3、Hip adduction 3（用戶寫 Hip abduction +adduction各 3，兩邊各 3；adduction 係計劃以外）、Leg curl 3（用戶寫 Laying leg curl；當 Lying leg curl；計劃 3，做到）、Leg extension 3（計劃 2）。冇做 Panatta Master Gluteus、Core crunch。",
+  "exercises": [
+    {
+      "name": "Pendulum squat",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Pendulum squat；代替計劃 Leg press"
+    },
+    {
+      "name": "Standing calf raise",
+      "sets": 2,
+      "reps": null,
+      "notes": "用戶寫 Standing calf；計劃 3，實際做 2"
+    },
+    {
+      "name": "Hip abduction",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Hip abduction +adduction各 3；計劃 3，做到"
+    },
+    {
+      "name": "Hip adduction",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Hip abduction +adduction各 3；計劃以外"
+    },
+    {
+      "name": "Leg curl",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Laying leg curl；當 Lying leg curl；計劃 3，今次做到 3"
+    },
+    {
+      "name": "Leg extension",
+      "sets": 3,
+      "reps": null,
+      "notes": "計劃建議 2，實際做 3"
+    }
+  ]
+}
