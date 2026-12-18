@@ -130,7 +130,7 @@
     "city": "london",
     "horizon": 2,
     "horizon_tag": "d2",
-    "bankroll": 400.0,
+    "bankroll": 300.0,
     "starting_bankroll": 1000,
     "bets_won": 0,
     "bets_lost": 6,

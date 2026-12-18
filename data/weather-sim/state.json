@@ -1,57 +1,57 @@
 {
-  "last_run": "2026-12-17T00:52:40Z",
-  "last_run_hkt": "2026-12-17 08:52 HKT",
+  "last_run": "2026-12-18T00:54:36Z",
+  "last_run_hkt": "2026-12-18 08:54 HKT",
   "run_type": "daily_settle_predict_bet",
   "strategy": "v3.3",
-  "predictions_file": "predictions/2026-12-17.json",
-  "open_bets": 2,
+  "predictions_file": "predictions/2026-12-18.json",
+  "open_bets": 3,
   "no_market_bets": 65,
-  "total_staked_in_open": 200,
+  "total_staked_in_open": 300,
   "settled_this_run": [],
   "settlement_notes": [
-    "london_d3: converted no_market to open for 2026-12-18 @ 0.61 edge=0.1206",
-    "tokyo_d3: refused no_market conversion 2026-12-18 @ 0.27 (YES@0.27<0.4)",
-    "hong_kong_d3: refused no_market conversion 2026-12-18 @ 0.08 (YES@0.08<0.4)",
-    "london_d2: refused no_market conversion 2026-12-18 @ 0.06 (YES@0.06<0.4)",
-    "tokyo_d2: refused no_market conversion 2026-12-18 @ 0.11 (YES@0.11<0.4)",
-    "hong_kong_d2: refused no_market conversion 2026-12-18 @ 0.08 (YES@0.08<0.4)"
+    "london_d3: refused no_market conversion 2026-12-19 @ 0.05 (YES@0.05<0.4)",
+    "tokyo_d3: refused no_market conversion 2026-12-19 @ 0.07 (YES@0.07<0.4)",
+    "hong_kong_d3: refused no_market conversion 2026-12-19 @ 0.12 (YES@0.12<0.4)",
+    "london_d2: converted no_market to open for 2026-12-19 @ 0.6 edge=0.2267",
+    "tokyo_d2: refused no_market conversion 2026-12-19 @ 0.07 (YES@0.07<0.4)",
+    "hong_kong_d2: refused no_market conversion 2026-12-19 @ 0.12 (YES@0.12<0.4)"
   ],
   "missing_markets": [
     {
       "city": "london",
       "horizon": 2,
-      "target_date": "2026-12-19",
-      "expected_slug": "highest-temperature-in-london-on-december-19-2026"
-    },
-    {
-      "city": "london",
-      "horizon": 3,
       "target_date": "2026-12-20",
       "expected_slug": "highest-temperature-in-london-on-december-20-2026"
     },
     {
-      "city": "tokyo",
-      "horizon": 2,
-      "target_date": "2026-12-19",
-      "expected_slug": "highest-temperature-in-tokyo-on-december-19-2026"
+      "city": "london",
+      "horizon": 3,
+      "target_date": "2026-12-21",
+      "expected_slug": "highest-temperature-in-london-on-december-21-2026"
     },
     {
       "city": "tokyo",
-      "horizon": 3,
+      "horizon": 2,
       "target_date": "2026-12-20",
       "expected_slug": "highest-temperature-in-tokyo-on-december-20-2026"
     },
     {
+      "city": "tokyo",
+      "horizon": 3,
+      "target_date": "2026-12-21",
+      "expected_slug": "highest-temperature-in-tokyo-on-december-21-2026"
+    },
+    {
       "city": "hong_kong",
       "horizon": 2,
-      "target_date": "2026-12-19",
-      "expected_slug": "highest-temperature-in-hong-kong-on-december-19-2026"
+      "target_date": "2026-12-20",
+      "expected_slug": "highest-temperature-in-hong-kong-on-december-20-2026"
     },
     {
       "city": "hong_kong",
       "horizon": 3,
-      "target_date": "2026-12-20",
-      "expected_slug": "highest-temperature-in-hong-kong-on-december-20-2026"
+      "target_date": "2026-12-21",
+      "expected_slug": "highest-temperature-in-hong-kong-on-december-21-2026"
     }
   ],
   "bias_table": {
