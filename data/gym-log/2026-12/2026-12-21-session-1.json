@@ -1,0 +1,46 @@
+{
+  "id": "20261221-session-1",
+  "logged_at": "2026-12-21T19:21:26+08:00",
+  "date": "2026-12-21",
+  "session_type": "A1_chest_bias",
+  "rest_between_sets": null,
+  "notes": "12/21 做 A1（原建議約 12/19，遲兩日；冇寫日期，當報告日 12/21）。ISO lateral press 3（確認平板 ISO lateral bench press，唔係 incline）、Shoulder press 2、Super high row 2（計劃 3）、Pullover 3（Panatta pullover，代替 Lat pulldown）、Standing chest flies 3、Standing lateral raise 2。冇做 Lat pulldown，亦冇做 incline press。",
+  "exercises": [
+    {
+      "name": "ISO lateral bench press",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 ISO lateral press；確認係平板，唔係 incline。計劃 A1 係 ISO lateral incline press 3"
+    },
+    {
+      "name": "Shoulder press",
+      "sets": 2,
+      "reps": null,
+      "notes": "計劃 2，做到"
+    },
+    {
+      "name": "Super high row",
+      "sets": 2,
+      "reps": null,
+      "notes": "計劃 3，實際做 2"
+    },
+    {
+      "name": "Panatta pullover",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Pullover；當闊背替代，代替計劃 Lat pulldown"
+    },
+    {
+      "name": "Standing chest fly",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Standing chest flies；計劃 3"
+    },
+    {
+      "name": "Lateral raise",
+      "sets": 2,
+      "reps": null,
+      "notes": "用戶寫 Standing lateral raise；計劃 2，A 日一定做，有做"
+    }
+  ]
+}
