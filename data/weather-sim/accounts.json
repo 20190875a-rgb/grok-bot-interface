@@ -302,7 +302,7 @@
     "city": "tokyo",
     "horizon": 1,
     "horizon_tag": "d1",
-    "bankroll": 552.1385,
+    "bankroll": 452.1385,
     "starting_bankroll": 1000,
     "bets_won": 3,
     "bets_lost": 8,
@@ -603,7 +603,7 @@
     "bankroll": 1116.1246,
     "starting_bankroll": 1000,
     "bets_won": 3,
-    "bets_lost": 2,
+    "bets_lost": 3,
     "history": [
       {
         "target_date": "2026-11-09",
@@ -648,6 +648,15 @@
         "resolved": "21°C",
         "stake": 100,
         "payout": 222.2222,
+        "settlement_mode": "polymarket_price_after_local_day_plus_6h"
+      },
+      {
+        "target_date": "2026-12-21",
+        "result": "lost",
+        "bucket": "16°C",
+        "resolved": "15°C",
+        "stake": 100,
+        "payout": 0,
         "settlement_mode": "polymarket_price_after_local_day_plus_6h"
       }
     ],
