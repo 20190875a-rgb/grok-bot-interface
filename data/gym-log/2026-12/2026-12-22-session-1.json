@@ -1,0 +1,46 @@
+{
+  "id": "20261222-session-1",
+  "logged_at": "2026-12-22T14:05:29+08:00",
+  "date": "2026-12-22",
+  "session_type": "B_lower",
+  "rest_between_sets": null,
+  "notes": "12/22 提早一日做 B（原建議約 12/23；冇寫日期，當報告日 12/22）。Leg press 3、Hip abduction 3、Hip adduction 3（用戶寫 Hip abduction 3 hip adduction 3；adduction 係計劃以外）、Standing calf raise 3（用戶寫 Standing calf）、Core crunch 3（用戶寫 Abdominal；計劃 2）、Leg extension 3（計劃 2）。冇做 Lying leg curl、Panatta Master Gluteus。",
+  "exercises": [
+    {
+      "name": "Leg press",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Leg press；計劃 3，做到"
+    },
+    {
+      "name": "Hip abduction",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Hip abduction 3 hip adduction 3；計劃 3，做到"
+    },
+    {
+      "name": "Hip adduction",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Hip abduction 3 hip adduction 3；計劃以外"
+    },
+    {
+      "name": "Standing calf raise",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Standing calf；計劃 3，做到"
+    },
+    {
+      "name": "Core crunch",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Abdominal；當 Core crunch／腹肌機；計劃 2，實際做 3"
+    },
+    {
+      "name": "Leg extension",
+      "sets": 3,
+      "reps": null,
+      "notes": "計劃建議 2，實際做 3"
+    }
+  ]
+}
