@@ -1,0 +1,46 @@
+{
+  "id": "20261223-session-1",
+  "logged_at": "2026-12-23T18:38:30+08:00",
+  "date": "2026-12-23",
+  "session_type": "A2_back_bias",
+  "rest_between_sets": null,
+  "notes": "12/23 提早一日做 A2（原建議約 12/24；冇寫日期，當報告日 12/23）。Iso-lateral incline low row 3（用戶寫 ISO lateral low row；計劃 3）、ISO lateral incline press 3（計劃 2）、Lat pulldown 2（纜索，計劃以外，低位划船今次有做）、Upper back 2（計劃 3）、Super high row 2（計劃 3）、Lateral raise 2（計劃 3；A 日一定做，今次有做）。",
+  "exercises": [
+    {
+      "name": "Iso-lateral incline low row",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 ISO lateral low row；計劃 3，做到"
+    },
+    {
+      "name": "ISO lateral incline press",
+      "sets": 3,
+      "reps": null,
+      "notes": "計劃建議 2，實際做 3"
+    },
+    {
+      "name": "Lat pulldown",
+      "sets": 2,
+      "reps": null,
+      "notes": "纜索 Lat pulldown，唔係 Life Fitness pulldown；計劃以外（低位划船今次有做，所以係額外加）"
+    },
+    {
+      "name": "Upper back",
+      "sets": 2,
+      "reps": null,
+      "notes": "計劃建議 3，實際做 2"
+    },
+    {
+      "name": "Super high row",
+      "sets": 2,
+      "reps": null,
+      "notes": "計劃建議 3，實際做 2"
+    },
+    {
+      "name": "Lateral raise",
+      "sets": 2,
+      "reps": null,
+      "notes": "計劃建議 3，實際做 2；A 日一定做，今次有做"
+    }
+  ]
+}

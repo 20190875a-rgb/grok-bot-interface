@@ -78,8 +78,15 @@
       "session_type": "B_lower",
       "file": "2026-12/2026-12-22-session-1.json",
       "exercise_count": 6
+    },
+    {
+      "id": "20261223-session-1",
+      "date": "2026-12-23",
+      "session_type": "A2_back_bias",
+      "file": "2026-12/2026-12-23-session-1.json",
+      "exercise_count": 6
     }
   ],
-  "updated_at": "2026-12-22T14:05:29+08:00",
-  "session_count": 11
+  "updated_at": "2026-12-23T18:38:30+08:00",
+  "session_count": 12
 }
