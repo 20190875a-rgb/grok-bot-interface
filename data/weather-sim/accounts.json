@@ -4,7 +4,7 @@
     "city": "london",
     "horizon": 1,
     "horizon_tag": "d1",
-    "bankroll": 899.7441,
+    "bankroll": 799.7441,
     "starting_bankroll": 1000,
     "bets_won": 8,
     "bets_lost": 8,
@@ -224,9 +224,9 @@
     "city": "london",
     "horizon": 3,
     "horizon_tag": "d3",
-    "bankroll": 956.4099,
+    "bankroll": 1103.4687,
     "starting_bankroll": 1000,
-    "bets_won": 6,
+    "bets_won": 7,
     "bets_lost": 5,
     "history": [
       {
@@ -316,6 +316,14 @@
         "resolved": "9°C",
         "stake": 100,
         "payout": 0
+      },
+      {
+        "target_date": "2026-12-25",
+        "result": "won",
+        "bucket": "14°C",
+        "resolved": "14°C",
+        "stake": 100,
+        "payout": 147.0588
       }
     ],
     "reset_at": "2026-10-26 17:31 HKT",
@@ -632,7 +640,7 @@
     "city": "hong_kong",
     "horizon": 1,
     "horizon_tag": "d1",
-    "bankroll": 1116.1246,
+    "bankroll": 1016.1246,
     "starting_bankroll": 1000,
     "bets_won": 3,
     "bets_lost": 3,
@@ -741,9 +749,9 @@
     "city": "hong_kong",
     "horizon": 3,
     "horizon_tag": "d3",
-    "bankroll": 850.0,
+    "bankroll": 972.2222,
     "starting_bankroll": 1000,
-    "bets_won": 1,
+    "bets_won": 2,
     "bets_lost": 2,
     "history": [
       {
@@ -771,6 +779,15 @@
         "resolved": "22°C",
         "stake": 100,
         "payout": 0,
+        "settlement_mode": "polymarket_price_after_local_day_plus_6h"
+      },
+      {
+        "target_date": "2026-12-25",
+        "result": "won",
+        "bucket": "21°C",
+        "resolved": "21°C",
+        "stake": 100,
+        "payout": 222.2222,
         "settlement_mode": "polymarket_price_after_local_day_plus_6h"
       }
     ],
