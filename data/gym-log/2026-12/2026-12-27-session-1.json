@@ -1,0 +1,46 @@
+{
+  "id": "20261227-session-1",
+  "logged_at": "2026-12-27T17:37:21+08:00",
+  "date": "2026-12-27",
+  "session_type": "A1_chest_bias",
+  "rest_between_sets": null,
+  "notes": "12/27 照建議日做 A1（建議日 12/27，當日做）。Chest press 3（用戶寫 Chest press；係 2026-11-25 用過嗰款平板 chest press，唔係 ISO lateral incline press；計劃嘅 ISO lateral incline press 3 冇做，改做咗 Chest press）、Lat pulldown 3（用戶寫 ISO lateral front lat pulldown；計劃 2）、Super high row 3（用戶寫 ISO lateral high row；計劃 3）、Shoulder press 3（計劃 2）、Standing chest fly 3（計劃 3）、Lateral raise 3（計劃 2；A 日一定做，今次有做）。冇做 ISO lateral incline press。",
+  "exercises": [
+    {
+      "name": "Chest press",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Chest press；平板 chest press（2026-11-25 用過嗰款），唔係 ISO lateral incline press；代替計劃嘅 ISO lateral incline press 3，incline press 今次冇做"
+    },
+    {
+      "name": "Lat pulldown",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 ISO lateral front lat pulldown；記做 Lat pulldown；計劃 2，實際做 3"
+    },
+    {
+      "name": "Super high row",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 ISO lateral high row；記做 Super high row；計劃 3，做到"
+    },
+    {
+      "name": "Shoulder press",
+      "sets": 3,
+      "reps": null,
+      "notes": "計劃 2，實際做 3"
+    },
+    {
+      "name": "Standing chest fly",
+      "sets": 3,
+      "reps": null,
+      "notes": "計劃 3，做到"
+    },
+    {
+      "name": "Lateral raise",
+      "sets": 3,
+      "reps": null,
+      "notes": "計劃 2，實際做 3；A 日一定做，今次有做"
+    }
+  ]
+}
