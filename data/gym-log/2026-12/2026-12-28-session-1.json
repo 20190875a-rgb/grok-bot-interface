@@ -1,0 +1,46 @@
+{
+  "id": "20261228-session-1",
+  "logged_at": "2026-12-28T16:12:55+08:00",
+  "date": "2026-12-28",
+  "session_type": "B_lower",
+  "rest_between_sets": null,
+  "notes": "12/28 提早一日做 B（原建議約 12/29；冇寫日期，當報告日 12/28）。3D Multi Abduction 3（用戶寫 3d multi abduction；代替計劃 Hip abduction）、Pendulum kick back 3（照寫；唔係 Pendulum squat；計劃以外，exercise-muscles 未有呢個名，熱力圖暫時唔會計）、Leg extension 3（計劃 2）、Leg press 3（計劃 3，做到）、Standing calf raise 3（用戶寫 Standing calf；計劃 3，做到）、Seated leg curl 3（用戶寫 Sitting leg curl；坐姿，唔係 Lying leg curl；計劃 Lying leg curl 3，腘繩 curl 今次有做）。冇做 Panatta Master Gluteus、Core crunch。",
+  "exercises": [
+    {
+      "name": "3D Multi Abduction",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 3d multi abduction；代替計劃 Hip abduction"
+    },
+    {
+      "name": "Pendulum kick back",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Pendulum kick back；照寫，唔係 Pendulum squat；計劃以外；肌肉對照表未有呢個名"
+    },
+    {
+      "name": "Leg extension",
+      "sets": 3,
+      "reps": null,
+      "notes": "計劃建議 2，實際做 3"
+    },
+    {
+      "name": "Leg press",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Leg press；計劃 3，做到"
+    },
+    {
+      "name": "Standing calf raise",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Standing calf；計劃 3，做到"
+    },
+    {
+      "name": "Seated leg curl",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Sitting leg curl；坐姿 leg curl，唔係 Lying leg curl；計劃 Lying leg curl 3，腘繩 curl 今次有做"
+    }
+  ]
+}
