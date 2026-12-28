@@ -659,7 +659,7 @@
     "bankroll": 916.1246,
     "starting_bankroll": 1000,
     "bets_won": 3,
-    "bets_lost": 3,
+    "bets_lost": 4,
     "history": [
       {
         "target_date": "2026-11-09",
@@ -711,6 +711,15 @@
         "result": "lost",
         "bucket": "16°C",
         "resolved": "15°C",
+        "stake": 100,
+        "payout": 0,
+        "settlement_mode": "polymarket_price_after_local_day_plus_6h"
+      },
+      {
+        "target_date": "2026-12-27",
+        "result": "lost",
+        "bucket": "15°C",
+        "resolved": "14°C",
         "stake": 100,
         "payout": 0,
         "settlement_mode": "polymarket_price_after_local_day_plus_6h"
@@ -768,7 +777,7 @@
     "bankroll": 972.2222,
     "starting_bankroll": 1000,
     "bets_won": 2,
-    "bets_lost": 2,
+    "bets_lost": 3,
     "history": [
       {
         "target_date": "2026-11-11",
@@ -804,6 +813,15 @@
         "resolved": "21°C",
         "stake": 100,
         "payout": 222.2222,
+        "settlement_mode": "polymarket_price_after_local_day_plus_6h"
+      },
+      {
+        "target_date": "2026-12-27",
+        "result": "lost",
+        "bucket": "15°C",
+        "resolved": "14°C",
+        "stake": 100,
+        "payout": 0,
         "settlement_mode": "polymarket_price_after_local_day_plus_6h"
       }
     ],
