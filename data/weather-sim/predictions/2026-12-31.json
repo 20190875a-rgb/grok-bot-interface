@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-31",
+  "as_of_utc": "2026-12-31T00:55:59Z",
+  "as_of_hkt": "2026-12-31 08:55 HKT",
+  "forecast_provider": "Open-Meteo",
+  "model_sources": [
+    "ecmwf_ifs025",
+    "gfs_seamless",
+    "icon_seamless"
+  ],
+  "strategy": "v3.3",
+  "cities": {
+    "london": {
+      "station": "EGLC",
+      "horizons": {
+        "d1": {
+          "target_local_date": "2027-01-01",
+          "raw_predicted_tmax_c": 4.93,
+          "bias_c": -0.31,
+          "predicted_tmax_c": 5.24,
+          "predicted_bucket": "5°C",
+          "model_sources": {
+            "ecmwf_ifs025": 3.5,
+            "gfs_seamless": 5.5,
+            "icon_seamless": 5.8
+          },
+          "ensemble_stdev_c": 1.02,
+          "ensemble_spread_c": 2.3,
+          "confidence": 0.6,
+          "model_p": 0.3295,
+          "edge": 0.1695,
+          "strategy": "v3.3",
+          "notes": "v3.3 Bias-corrected 4.93→5.24°C (bias -0.31); no fill model_p=0.3295 vs YES@0.16 (YES@0.16<0.4)",
+          "market_slug": "highest-temperature-in-london-on-january-1-2027"
+        },
+        "d2": {
+          "target_local_date": "2027-01-02",
+          "raw_predicted_tmax_c": 3.97,
+          "bias_c": -0.32,
+          "predicted_tmax_c": 4.29,
+          "predicted_bucket": "4°C",
+          "model_sources": {
+            "ecmwf_ifs025": 3.3,
+            "gfs_seamless": 4.2,
+            "icon_seamless": 4.4
+          },
+          "ensemble_stdev_c": 0.48,
+          "ensemble_spread_c": 1.1,
+          "confidence": 0.68,
+          "model_p": 0.5733,
+          "edge": null,
+          "strategy": "v3.3",
+          "notes": "Paper prediction only; bankroll not deducted until market exists",
+          "market_slug": null
+        },
+        "d3": {
+          "target_local_date": "2027-01-03",
+          "raw_predicted_tmax_c": 4.63,
+          "bias_c": -0.28,
+          "predicted_tmax_c": 4.91,
+          "predicted_bucket": "5°C",
+          "model_sources": {
+            "ecmwf_ifs025": 3.7,
+            "gfs_seamless": 6.2,
+            "icon_seamless": 4.0
+          },
+          "ensemble_stdev_c": 1.11,
+          "ensemble_spread_c": 2.5,
+          "confidence": 0.58,
+          "model_p": 0.3101,
+          "edge": null,
+          "strategy": "v3.3",
+          "notes": "Paper prediction only; bankroll not deducted until market exists",
+          "market_slug": null
+        }
+      }
+    },
+    "tokyo": {
+      "station": "RJTT",
+      "horizons": {
+        "d1": {
+          "target_local_date": "2027-01-01",
+          "raw_predicted_tmax_c": 13.73,
+          "bias_c": -0.31,
+          "predicted_tmax_c": 14.04,
+          "predicted_bucket": "14°C",
+          "model_sources": {
+            "ecmwf_ifs025": 12.1,
+            "gfs_seamless": 13.7,
+            "icon_seamless": 15.4
+          },
+          "ensemble_stdev_c": 1.35,
+          "ensemble_spread_c": 3.3,
+          "confidence": 0.55,
+          "model_p": 0.2381,
+          "edge": 0.0581,
+          "strategy": "v3.3",
+          "notes": "v3.3 Bias-corrected 13.73→14.04°C (bias -0.31); no fill model_p=0.2381 vs YES@0.18 (YES@0.18<0.4; edge=0.0581 need>=0.1)",
+          "market_slug": "highest-temperature-in-tokyo-on-january-1-2027"
+        },
+        "d2": {
+          "target_local_date": "2027-01-02",
+          "raw_predicted_tmax_c": 8.83,
+          "bias_c": -0.14,
+          "predicted_tmax_c": 8.97,
+          "predicted_bucket": "9°C",
+          "model_sources": {
+            "ecmwf_ifs025": 6.9,
+            "gfs_seamless": 9.6,
+            "icon_seamless": 10.0
+          },
+          "ensemble_stdev_c": 1.38,
+          "ensemble_spread_c": 3.1,
+          "confidence": 0.54,
+          "model_p": 0.2529,
+          "edge": null,
+          "strategy": "v3.3",
+          "notes": "Paper prediction only; bankroll not deducted until market exists",
+          "market_slug": null
+        },
+        "d3": {
+          "target_local_date": "2027-01-03",
+          "raw_predicted_tmax_c": 8.3,
+          "bias_c": -0.26,
+          "predicted_tmax_c": 8.56,
+          "predicted_bucket": "9°C",
+          "model_sources": {
+            "ecmwf_ifs025": 7.2,
+            "gfs_seamless": 9.1,
+            "icon_seamless": 8.6
+          },
+          "ensemble_stdev_c": 0.8,
+          "ensemble_spread_c": 1.9,
+          "confidence": 0.63,
+          "model_p": 0.364,
+          "edge": null,
+          "strategy": "v3.3",
+          "notes": "Paper prediction only; bankroll not deducted until market exists",
+          "market_slug": null
+        }
+      }
+    },
+    "hong_kong": {
+      "station": "VHHH",
+      "horizons": {
+        "d1": {
+          "target_local_date": "2027-01-01",
+          "raw_predicted_tmax_c": 19.7,
+          "bias_c": -0.19,
+          "predicted_tmax_c": 19.89,
+          "predicted_bucket": "20°C",
+          "model_sources": {
+            "ecmwf_ifs025": 19.3,
+            "gfs_seamless": 21.6,
+            "icon_seamless": 18.2
+          },
+          "ensemble_stdev_c": 1.42,
+          "ensemble_spread_c": 3.4,
+          "confidence": 0.54,
+          "model_p": 0.2309,
+          "edge": -0.2891,
+          "strategy": "v3.3",
+          "notes": "v3.3 Bias-corrected 19.7→19.89°C (bias -0.19); no fill model_p=0.2309 vs YES@0.52 (edge=-0.2891 need>=0.1)",
+          "market_slug": "highest-temperature-in-hong-kong-on-january-1-2027"
+        },
+        "d2": {
+          "target_local_date": "2027-01-02",
+          "raw_predicted_tmax_c": 16.1,
+          "bias_c": -0.92,
+          "predicted_tmax_c": 17.02,
+          "predicted_bucket": "17°C",
+          "model_sources": {
+            "ecmwf_ifs025": 17.4,
+            "gfs_seamless": 15.8,
+            "icon_seamless": 15.1
+          },
+          "ensemble_stdev_c": 0.96,
+          "ensemble_spread_c": 2.3,
+          "confidence": 0.61,
+          "model_p": 0.3362,
+          "edge": null,
+          "strategy": "v3.3",
+          "notes": "Paper prediction only; bankroll not deducted until market exists",
+          "market_slug": null
+        },
+        "d3": {
+          "target_local_date": "2027-01-03",
+          "raw_predicted_tmax_c": 16.1,
+          "bias_c": -0.71,
+          "predicted_tmax_c": 16.81,
+          "predicted_bucket": "17°C",
+          "model_sources": {
+            "ecmwf_ifs025": 18.9,
+            "gfs_seamless": 15.0,
+            "icon_seamless": 14.4
+          },
+          "ensemble_stdev_c": 1.99,
+          "ensemble_spread_c": 4.5,
+          "confidence": 0.45,
+          "model_p": 0.1752,
+          "edge": null,
+          "strategy": "v3.3",
+          "notes": "Paper prediction only; bankroll not deducted until market exists",
+          "market_slug": null
+        }
+      }
+    }
+  }
+}
