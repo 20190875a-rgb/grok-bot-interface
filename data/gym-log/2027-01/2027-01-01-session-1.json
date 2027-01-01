@@ -1,0 +1,46 @@
+{
+  "id": "20270101-session-1",
+  "logged_at": "2027-01-01T19:39:18+08:00",
+  "date": "2027-01-01",
+  "session_type": "A1_chest_bias",
+  "rest_between_sets": null,
+  "notes": "1/1 照建議日做 A1（建議日 2027-01-01，當日做；冇寫日期，當報告日 1/1）。Chest press 3（用戶寫 Chest press；平板 chest press，唔係 ISO lateral incline press；計劃嘅 ISO lateral incline press 3 冇做）、Upper back 3（計劃以外；計劃嘅 Super high row 3 冇做）、Panatta pullover 2（用戶寫 Pullover；代替 Lat pulldown；計劃 Lat pulldown 2）、Shoulder press 3（計劃 2）、Standing chest fly 3（用戶寫 Standing chest flies；計劃 3，做到）、Lateral raise 3（用戶寫 Standing lateral raise；計劃 2；A 日一定做，今次有做）。冇做 ISO lateral incline press、Super high row、Lat pulldown。",
+  "exercises": [
+    {
+      "name": "Chest press",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Chest press；平板 chest press，唔係 ISO lateral incline press；代替計劃嘅 ISO lateral incline press 3，incline press 今次冇做"
+    },
+    {
+      "name": "Upper back",
+      "sets": 3,
+      "reps": null,
+      "notes": "計劃以外；計劃嘅 Super high row 3 今次冇做"
+    },
+    {
+      "name": "Panatta pullover",
+      "sets": 2,
+      "reps": null,
+      "notes": "用戶寫 Pullover；代替 Lat pulldown；計劃 Lat pulldown 2"
+    },
+    {
+      "name": "Shoulder press",
+      "sets": 3,
+      "reps": null,
+      "notes": "計劃 2，實際做 3"
+    },
+    {
+      "name": "Standing chest fly",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Standing chest flies；計劃 3，做到"
+    },
+    {
+      "name": "Lateral raise",
+      "sets": 3,
+      "reps": null,
+      "notes": "用戶寫 Standing lateral raise；計劃 2，實際做 3；A 日一定做，今次有做"
+    }
+  ]
+}

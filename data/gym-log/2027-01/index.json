@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "month": "2027-01",
+  "updated_at": "2027-01-01T19:39:18+08:00",
+  "session_count": 1,
+  "sessions": [
+    {
+      "id": "20270101-session-1",
+      "date": "2027-01-01",
+      "session_type": "A1_chest_bias",
+      "file": "2027-01/2027-01-01-session-1.json",
+      "exercise_count": 6
+    }
+  ]
+}
