@@ -9,12 +9,14 @@ import type { Key } from "react";
 const ITEMS = [
   { id: "gym", href: "/", label: "Gym" },
   { id: "predictions", href: "/predictions", label: "Predictions" },
+  { id: "timer", href: "/timer", label: "計時" },
 ] as const;
 
 const grokIconSrc = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/grok-bot-icon.webp`;
 
 function selectedId(pathname: string): string {
   if (pathname.startsWith("/predictions")) return "predictions";
+  if (pathname.startsWith("/timer")) return "timer";
   return "gym";
 }
 
